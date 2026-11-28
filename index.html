@@ -41,9 +41,13 @@
         border:1px solid rgba(56,189,248,.35); color:#7dd3fc; font-size:12px; font-weight:600;
         padding:6px 11px; border-radius:999px; white-space:nowrap}
   .dot{width:7px; height:7px; border-radius:50%; background:#38bdf8; box-shadow:0 0 0 4px rgba(56,189,248,.18)}
-  .rate-row{margin-top:22px; display:flex; align-items:flex-end; gap:14px; flex-wrap:wrap}
+  .rate-row{margin-top:22px; display:flex; align-items:flex-end; gap:24px; flex-wrap:wrap}
+  .rate-divider{width:1px; height:64px; background:rgba(148,163,184,.25); align-self:center}
+  @media (max-width:600px){.rate-divider{display:none}}
   .rate-label{display:block; font-size:12.5px; color:#94a3b8}
   .rate{display:block; font-size:52px; font-weight:800; line-height:1.05; color:#38bdf8; letter-spacing:-.02em}
+  .rate.eff{color:#34d399}
+  .rate.eff small{color:#6ee7b7}
   .rate small{font-size:24px; font-weight:700; margin-left:1px; color:#7dd3fc}
   .badge{display:inline-block; font-size:13px; font-weight:700; padding:5px 11px; border-radius:9px}
   .badge.up{background:rgba(22,163,74,.18); color:#4ade80; border:1px solid rgba(74,222,128,.35)}
@@ -139,6 +143,12 @@
     </div>
     <div class="rate-row">
       <div>
+        <span class="rate-label">미제출 제외 계약률 (서류 미제출 73세대 제외 · 562세대)</span>
+        <strong class="rate eff">48.6<small>%</small></strong>
+        <span class="rate-sub">273 / 562세대 · 어제 대비 +13.4%p</span>
+      </div>
+      <div class="rate-divider" aria-hidden="true"></div>
+      <div>
         <span class="rate-label">전체 계약률 (민간 635세대)</span>
         <strong class="rate">43.0<small>%</small></strong>
         <span class="rate-sub">273 / 635세대 · 어제 대비 +75세대</span>
@@ -221,7 +231,7 @@
     <p><b>판별 방법</b> 하자이걸로(26065Z)에서 동별로 선택 가능한 호수가 계약 완료, 선택창에 없는 호수가 계약 예정입니다.</p>
     <p><b>출처</b> 하자이걸로 현장 26065Z 등록 세대 · 당첨자·예비당첨자 발표(2026-11-17) 특별·일반공급 구분 · 공고문(2026-11-03)</p>
     <p><b>주의</b> 사이트 목록 기준 집계로, 실제 계약 체결과 시차가 있을 수 있습니다. 101동 304호·102동 202호는 사이트에 등록돼 있으나 SH(공공임대) 호실이라 민간 635세대 집계에서 제외했습니다.</p>
-    <p>생성 2026-11-28 16:38:23 KST</p>
+    <p>생성 2026-11-28 17:05:05 KST</p>
   </footer>
 </main>
 </body>

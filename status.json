@@ -3,9 +3,12 @@
   "updated_at": "2026-11-28T16:36:00+09:00",
   "summary": {
     "tot_priv": 635,
+    "no_doc_count": 73,
+    "eff_priv": 562,
     "tot_cont": 273,
     "tot_avail": 362,
     "contract_rate": 43.0,
+    "eff_contract_rate": 48.6,
     "tot_sp_av": 67,
     "tot_gn_av": 295,
     "tot_sp_cont": 61,
@@ -79,6 +82,8 @@
     }
   },
   "rate": 43.0,
+  "effective_total": 562,
+  "effective_rate": 48.6,
   "yesterday": {
     "contracted": 198,
     "diff_count": 75,
