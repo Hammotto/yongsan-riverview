@@ -1,22 +1,22 @@
 {
-  "label": "2026.11.29 17:02 기준",
-  "updated_at": "2026-11-29T17:02:00+09:00",
+  "label": "2026.11.30 15:47 기준",
+  "updated_at": "2026-11-30T15:47:00+09:00",
   "summary": {
     "tot_priv": 635,
     "no_doc_count": 73,
     "eff_priv": 562,
-    "tot_cont": 305,
-    "tot_avail": 330,
-    "contract_rate": 48.0,
-    "eff_contract_rate": 54.3,
-    "tot_sp_av": 66,
+    "tot_cont": 306,
+    "tot_avail": 329,
+    "contract_rate": 48.2,
+    "eff_contract_rate": 54.4,
+    "tot_sp_av": 65,
     "tot_gn_av": 264,
-    "tot_sp_cont": 62,
+    "tot_sp_cont": 63,
     "tot_gn_cont": 243,
     "sh_reg": 2,
-    "youth_av": 67,
+    "youth_av": 66,
     "newly_av": 263,
-    "youth_sp": 17,
+    "youth_sp": 16,
     "youth_gn": 50,
     "newly_sp": 49,
     "newly_gn": 214,
@@ -30,10 +30,10 @@
       },
       "35": {
         "tot": 73,
-        "avail": 48,
-        "sp_av": 14,
+        "avail": 47,
+        "sp_av": 13,
         "gn_av": 34,
-        "cont_av": 25
+        "cont_av": 26
       },
       "56": {
         "tot": 342,
@@ -53,10 +53,10 @@
     "dongs": {
       "101": {
         "priv": 103,
-        "avail": 67,
-        "sp_av": 17,
+        "avail": 66,
+        "sp_av": 16,
         "gn_av": 50,
-        "cont": 36
+        "cont": 37
       },
       "102": {
         "priv": 188,
@@ -81,19 +81,23 @@
       }
     }
   },
-  "rate": 48.0,
+  "rate": 48.2,
   "effective_total": 562,
-  "effective_rate": 54.3,
+  "effective_rate": 54.4,
   "yesterday": {
-    "contracted": 273,
-    "diff_count": 32,
-    "diff_pp": 5.0
+    "contracted": 305,
+    "diff_count": 1,
+    "diff_pp": 0.2
   },
   "changes": {
-    "since": "2026.11.29 16:32 기준",
-    "new_count": 0,
+    "since": "2026.11.29 17:02 기준",
+    "new_count": 1,
     "removed_count": 0,
-    "new_units": {},
+    "new_units": {
+      "101": [
+        2302
+      ]
+    },
     "removed_units": {}
   },
   "units": {
@@ -133,6 +137,7 @@
       2206,
       2209,
       2211,
+      2302,
       2402,
       2407
     ],
