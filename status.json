@@ -1,6 +1,6 @@
 {
-  "label": "2026.12.02 16:05 기준",
-  "updated_at": "2026-12-02T16:05:00+09:00",
+  "label": "2026.12.02 17:10 기준",
+  "updated_at": "2026-12-02T17:10:00+09:00",
   "summary": {
     "tot_priv": 635,
     "no_doc_count": 73,
@@ -90,17 +90,10 @@
     "diff_pp": 1.4
   },
   "changes": {
-    "since": "2026.12.02 15:21 기준",
-    "new_count": 2,
+    "since": "2026.12.02 16:05 기준",
+    "new_count": 0,
     "removed_count": 0,
-    "new_units": {
-      "103": [
-        1106
-      ],
-      "104": [
-        2502
-      ]
-    },
+    "new_units": {},
     "removed_units": {}
   },
   "units": {
