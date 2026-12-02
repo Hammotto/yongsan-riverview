@@ -1,6 +1,6 @@
 {
-  "label": "2026.12.01 18:03 기준",
-  "updated_at": "2026-12-01T18:03:00+09:00",
+  "label": "2026.12.02 11:03 기준",
+  "updated_at": "2026-12-02T11:03:00+09:00",
   "summary": {
     "tot_priv": 635,
     "no_doc_count": 73,
@@ -85,12 +85,12 @@
   "effective_total": 562,
   "effective_rate": 55.0,
   "yesterday": {
-    "contracted": 306,
-    "diff_count": 3,
-    "diff_pp": 0.5
+    "contracted": 309,
+    "diff_count": 0,
+    "diff_pp": 0.0
   },
   "changes": {
-    "since": "2026.12.01 17:04 기준",
+    "since": "2026.12.01 18:03 기준",
     "new_count": 0,
     "removed_count": 0,
     "new_units": {},
@@ -417,5 +417,5 @@
       2708
     ]
   },
-  "schedule": "매일 10:00~18:00 정각 1시간 간격"
+  "schedule": "매일 11:00~17:00 정각 1시간 간격"
 }
