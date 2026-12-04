@@ -29,28 +29,40 @@
         "avail": 19,
         "sp_av": 3,
         "gn_av": 16,
-        "cont_av": 11
+        "cont_av": 11,
+        "res1_tot": 20,
+        "res1_cont": 1,
+        "res1_rate": 5.0
       },
       "35": {
         "tot": 73,
         "avail": 45,
         "sp_av": 13,
         "gn_av": 32,
-        "cont_av": 28
+        "cont_av": 28,
+        "res1_tot": 47,
+        "res1_cont": 2,
+        "res1_rate": 4.3
       },
       "56": {
         "tot": 342,
         "avail": 157,
         "sp_av": 31,
         "gn_av": 126,
-        "cont_av": 185
+        "cont_av": 185,
+        "res1_tot": 174,
+        "res1_cont": 17,
+        "res1_rate": 9.8
       },
       "61": {
         "tot": 190,
         "avail": 82,
         "sp_av": 15,
         "gn_av": 67,
-        "cont_av": 108
+        "cont_av": 108,
+        "res1_tot": 92,
+        "res1_cont": 10,
+        "res1_rate": 10.9
       }
     },
     "dongs": {
