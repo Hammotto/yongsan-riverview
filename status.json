@@ -1,28 +1,28 @@
 {
-  "label": "2026.12.04 16:02 기준",
-  "updated_at": "2026-12-04T16:02:00+09:00",
+  "label": "2026.12.04 17:02 기준",
+  "updated_at": "2026-12-04T17:02:00+09:00",
   "summary": {
     "tot_priv": 635,
     "no_doc_count": 73,
     "eff_priv": 562,
-    "tot_cont": 341,
-    "tot_avail": 294,
-    "contract_rate": 53.7,
-    "eff_contract_rate": 60.7,
+    "tot_cont": 342,
+    "tot_avail": 293,
+    "contract_rate": 53.9,
+    "eff_contract_rate": 60.9,
     "res1_tot": 333,
-    "res1_cont": 39,
-    "res1_rate": 11.7,
+    "res1_cont": 40,
+    "res1_rate": 12.0,
     "tot_sp_av": 61,
-    "tot_gn_av": 233,
+    "tot_gn_av": 232,
     "tot_sp_cont": 67,
-    "tot_gn_cont": 274,
+    "tot_gn_cont": 275,
     "sh_reg": 12,
     "youth_av": 64,
-    "newly_av": 230,
+    "newly_av": 229,
     "youth_sp": 16,
     "youth_gn": 48,
     "newly_sp": 45,
-    "newly_gn": 185,
+    "newly_gn": 184,
     "types": {
       "25": {
         "tot": 30,
@@ -56,13 +56,13 @@
       },
       "61": {
         "tot": 190,
-        "avail": 80,
+        "avail": 79,
         "sp_av": 15,
-        "gn_av": 65,
-        "cont_av": 110,
+        "gn_av": 64,
+        "cont_av": 111,
         "res1_tot": 92,
-        "res1_cont": 12,
-        "res1_rate": 13.0
+        "res1_cont": 13,
+        "res1_rate": 14.1
       }
     },
     "dongs": {
@@ -75,10 +75,10 @@
       },
       "102": {
         "priv": 188,
-        "avail": 85,
+        "avail": 84,
         "sp_av": 16,
-        "gn_av": 69,
-        "cont": 103
+        "gn_av": 68,
+        "cont": 104
       },
       "103": {
         "priv": 187,
@@ -96,27 +96,26 @@
       }
     }
   },
-  "rate": 53.7,
+  "rate": 53.9,
   "effective_total": 562,
-  "effective_rate": 60.7,
+  "effective_rate": 60.9,
   "reserve_1st": {
     "total": 333,
-    "contracted": 39,
-    "rate": 11.7
+    "contracted": 40,
+    "rate": 12.0
   },
   "yesterday": {
     "contracted": 328,
-    "diff_count": 13,
-    "diff_pp": 2.0
+    "diff_count": 14,
+    "diff_pp": 2.2
   },
   "changes": {
-    "since": "2026.12.04 15:02 기준",
-    "new_count": 2,
+    "since": "2026.12.04 16:02 기준",
+    "new_count": 1,
     "removed_count": 0,
     "new_units": {
       "102": [
-        503,
-        504
+        804
       ]
     },
     "removed_units": {}
@@ -190,6 +189,7 @@
       705,
       708,
       709,
+      804,
       805,
       807,
       901,
