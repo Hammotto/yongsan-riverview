@@ -1,32 +1,32 @@
 {
-  "label": "2026.12.05 13:02 기준",
-  "updated_at": "2026-12-05T13:02:00+09:00",
+  "label": "2026.12.05 14:02 기준",
+  "updated_at": "2026-12-05T14:02:00+09:00",
   "summary": {
     "tot_priv": 635,
     "no_doc_count": 73,
     "eff_priv": 562,
-    "tot_cont": 355,
-    "tot_avail": 280,
-    "contract_rate": 55.9,
-    "eff_contract_rate": 63.2,
+    "tot_cont": 364,
+    "tot_avail": 271,
+    "contract_rate": 57.3,
+    "eff_contract_rate": 64.8,
     "res1_tot": 333,
-    "res1_cont": 53,
-    "res1_rate": 15.9,
+    "res1_cont": 62,
+    "res1_rate": 18.6,
     "res1_sp_tot": 66,
-    "res1_sp_cont": 9,
+    "res1_sp_cont": 10,
     "res1_gn_tot": 267,
-    "res1_gn_cont": 44,
-    "tot_sp_av": 57,
-    "tot_gn_av": 223,
-    "tot_sp_cont": 71,
-    "tot_gn_cont": 284,
+    "res1_gn_cont": 52,
+    "tot_sp_av": 56,
+    "tot_gn_av": 215,
+    "tot_sp_cont": 72,
+    "tot_gn_cont": 292,
     "sh_reg": 12,
     "youth_av": 61,
-    "newly_av": 219,
+    "newly_av": 210,
     "youth_sp": 15,
     "youth_gn": 46,
-    "newly_sp": 42,
-    "newly_gn": 177,
+    "newly_sp": 41,
+    "newly_gn": 169,
     "types": {
       "25": {
         "tot": 30,
@@ -58,31 +58,31 @@
       },
       "56": {
         "tot": 342,
-        "avail": 142,
-        "sp_av": 27,
-        "gn_av": 115,
-        "cont_av": 200,
+        "avail": 135,
+        "sp_av": 26,
+        "gn_av": 109,
+        "cont_av": 207,
         "res1_tot": 174,
-        "res1_cont": 32,
-        "res1_rate": 18.4,
+        "res1_cont": 39,
+        "res1_rate": 22.4,
         "res1_sp_tot": 33,
-        "res1_sp_cont": 6,
+        "res1_sp_cont": 7,
         "res1_gn_tot": 141,
-        "res1_gn_cont": 26
+        "res1_gn_cont": 32
       },
       "61": {
         "tot": 190,
-        "avail": 77,
+        "avail": 75,
         "sp_av": 15,
-        "gn_av": 62,
-        "cont_av": 113,
+        "gn_av": 60,
+        "cont_av": 115,
         "res1_tot": 92,
-        "res1_cont": 15,
-        "res1_rate": 16.3,
+        "res1_cont": 17,
+        "res1_rate": 18.5,
         "res1_sp_tot": 17,
         "res1_sp_cont": 2,
         "res1_gn_tot": 75,
-        "res1_gn_cont": 13
+        "res1_gn_cont": 15
       }
     },
     "dongs": {
@@ -95,10 +95,10 @@
       },
       "102": {
         "priv": 188,
-        "avail": 82,
+        "avail": 76,
         "sp_av": 15,
-        "gn_av": 67,
-        "cont": 106
+        "gn_av": 61,
+        "cont": 112
       },
       "103": {
         "priv": 187,
@@ -109,33 +109,43 @@
       },
       "104": {
         "priv": 157,
-        "avail": 63,
-        "sp_av": 15,
-        "gn_av": 48,
-        "cont": 94
+        "avail": 60,
+        "sp_av": 14,
+        "gn_av": 46,
+        "cont": 97
       }
     }
   },
-  "rate": 55.9,
+  "rate": 57.3,
   "effective_total": 562,
-  "effective_rate": 63.2,
+  "effective_rate": 64.8,
   "reserve_1st": {
     "total": 333,
-    "contracted": 53,
-    "rate": 15.9
+    "contracted": 62,
+    "rate": 18.6
   },
   "yesterday": {
     "contracted": 342,
-    "diff_count": 13,
-    "diff_pp": 2.0
+    "diff_count": 22,
+    "diff_pp": 3.4
   },
   "changes": {
-    "since": "2026.12.05 12:02 기준",
-    "new_count": 1,
+    "since": "2026.12.05 13:02 기준",
+    "new_count": 9,
     "removed_count": 0,
     "new_units": {
+      "102": [
+        707,
+        1101,
+        1103,
+        1303,
+        1505,
+        2304
+      ],
       "104": [
-        206
+        607,
+        2208,
+        2404
       ]
     },
     "removed_units": {}
@@ -210,6 +220,7 @@
       703,
       704,
       705,
+      707,
       708,
       709,
       804,
@@ -224,7 +235,9 @@
       1006,
       1008,
       1009,
+      1101,
       1102,
+      1103,
       1104,
       1105,
       1107,
@@ -236,6 +249,7 @@
       1208,
       1301,
       1302,
+      1303,
       1304,
       1305,
       1306,
@@ -243,6 +257,7 @@
       1402,
       1409,
       1501,
+      1505,
       1506,
       1508,
       1601,
@@ -284,6 +299,7 @@
       2206,
       2302,
       2303,
+      2304,
       2404,
       2406,
       2407,
@@ -437,6 +453,7 @@
       603,
       605,
       606,
+      607,
       701,
       703,
       704,
@@ -495,6 +512,7 @@
       2108,
       2205,
       2207,
+      2208,
       2301,
       2303,
       2305,
@@ -502,6 +520,7 @@
       2308,
       2401,
       2403,
+      2404,
       2405,
       2408,
       2501,
