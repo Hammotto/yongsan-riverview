@@ -1,6 +1,6 @@
 {
-  "label": "2026.12.05 17:02 기준",
-  "updated_at": "2026-12-05T17:02:00+09:00",
+  "label": "2026.12.06 11:02 기준",
+  "updated_at": "2026-12-06T11:02:00+09:00",
   "summary": {
     "tot_priv": 635,
     "no_doc_count": 73,
@@ -125,12 +125,12 @@
     "rate": 21.9
   },
   "yesterday": {
-    "contracted": 342,
-    "diff_count": 33,
-    "diff_pp": 5.2
+    "contracted": 375,
+    "diff_count": 0,
+    "diff_pp": 0.0
   },
   "changes": {
-    "since": "2026.12.05 16:02 기준",
+    "since": "2026.12.05 17:02 기준",
     "new_count": 0,
     "removed_count": 0,
     "new_units": {},
