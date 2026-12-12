@@ -1,32 +1,32 @@
 {
-  "label": "2026.12.12 14:02 기준",
-  "updated_at": "2026-12-12T14:02:00+09:00",
+  "label": "2026.12.12 15:02 기준",
+  "updated_at": "2026-12-12T15:02:00+09:00",
   "summary": {
     "tot_priv": 635,
     "no_doc_count": 73,
     "eff_priv": 562,
-    "tot_cont": 445,
-    "tot_avail": 190,
-    "contract_rate": 70.1,
-    "eff_contract_rate": 79.2,
+    "tot_cont": 450,
+    "tot_avail": 185,
+    "contract_rate": 70.9,
+    "eff_contract_rate": 80.1,
     "res1_tot": 333,
-    "res1_cont": 143,
-    "res1_rate": 42.9,
+    "res1_cont": 148,
+    "res1_rate": 44.4,
     "res1_sp_tot": 66,
     "res1_sp_cont": 31,
     "res1_gn_tot": 267,
-    "res1_gn_cont": 112,
+    "res1_gn_cont": 117,
     "tot_sp_av": 35,
-    "tot_gn_av": 155,
+    "tot_gn_av": 150,
     "tot_sp_cont": 93,
-    "tot_gn_cont": 352,
+    "tot_gn_cont": 357,
     "sh_reg": 12,
     "youth_av": 48,
-    "newly_av": 142,
+    "newly_av": 137,
     "youth_sp": 10,
     "youth_gn": 38,
     "newly_sp": 25,
-    "newly_gn": 117,
+    "newly_gn": 112,
     "types": {
       "25": {
         "tot": 30,
@@ -58,31 +58,31 @@
       },
       "56": {
         "tot": 342,
-        "avail": 94,
+        "avail": 91,
         "sp_av": 16,
-        "gn_av": 78,
-        "cont_av": 248,
+        "gn_av": 75,
+        "cont_av": 251,
         "res1_tot": 174,
-        "res1_cont": 80,
-        "res1_rate": 46.0,
+        "res1_cont": 83,
+        "res1_rate": 47.7,
         "res1_sp_tot": 33,
         "res1_sp_cont": 17,
         "res1_gn_tot": 141,
-        "res1_gn_cont": 63
+        "res1_gn_cont": 66
       },
       "61": {
         "tot": 190,
-        "avail": 48,
+        "avail": 46,
         "sp_av": 9,
-        "gn_av": 39,
-        "cont_av": 142,
+        "gn_av": 37,
+        "cont_av": 144,
         "res1_tot": 92,
-        "res1_cont": 44,
-        "res1_rate": 47.8,
+        "res1_cont": 46,
+        "res1_rate": 50.0,
         "res1_sp_tot": 17,
         "res1_sp_cont": 8,
         "res1_gn_tot": 75,
-        "res1_gn_cont": 36
+        "res1_gn_cont": 38
       }
     },
     "dongs": {
@@ -95,10 +95,10 @@
       },
       "102": {
         "priv": 188,
-        "avail": 51,
+        "avail": 48,
         "sp_av": 7,
-        "gn_av": 44,
-        "cont": 137
+        "gn_av": 41,
+        "cont": 140
       },
       "103": {
         "priv": 187,
@@ -109,38 +109,39 @@
       },
       "104": {
         "priv": 157,
-        "avail": 41,
+        "avail": 39,
         "sp_av": 10,
-        "gn_av": 31,
-        "cont": 116
+        "gn_av": 29,
+        "cont": 118
       }
     }
   },
-  "rate": 70.1,
+  "rate": 70.9,
   "effective_total": 562,
-  "effective_rate": 79.2,
+  "effective_rate": 80.1,
   "reserve_1st": {
     "total": 333,
-    "contracted": 143,
-    "rate": 42.9
+    "contracted": 148,
+    "rate": 44.4
   },
   "yesterday": {
     "contracted": 433,
-    "diff_count": 12,
-    "diff_pp": 1.9
+    "diff_count": 17,
+    "diff_pp": 2.7
   },
   "changes": {
-    "since": "2026.12.12 13:02 기준",
-    "new_count": 4,
+    "since": "2026.12.12 14:02 기준",
+    "new_count": 5,
     "removed_count": 0,
     "new_units": {
       "102": [
-        1407,
-        2203
+        408,
+        501,
+        2102
       ],
       "104": [
-        303,
-        404
+        1501,
+        2607
       ]
     },
     "removed_units": {}
@@ -222,6 +223,8 @@
       308,
       406,
       407,
+      408,
+      501,
       502,
       503,
       504,
@@ -319,6 +322,7 @@
       2008,
       2009,
       2101,
+      2102,
       2104,
       2106,
       2109,
@@ -551,6 +555,7 @@
       1404,
       1406,
       1408,
+      1501,
       1502,
       1505,
       1508,
@@ -605,6 +610,7 @@
       2601,
       2604,
       2606,
+      2607,
       2608,
       2701,
       2703,
