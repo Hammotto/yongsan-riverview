@@ -10,8 +10,8 @@
     "contract_rate": 71.8,
     "eff_contract_rate": 81.1,
     "res1_tot": 333,
-    "res1_cont": 155,
-    "res1_rate": 46.5,
+    "res1_cont": 153,
+    "res1_rate": 45.9,
     "res1_sp_tot": 66,
     "res1_sp_cont": 35,
     "res1_gn_tot": 267,
@@ -122,8 +122,8 @@
   "effective_rate": 81.1,
   "reserve_1st": {
     "total": 333,
-    "contracted": 155,
-    "rate": 46.5
+    "contracted": 153,
+    "rate": 45.9
   },
   "yesterday": {
     "contracted": null,
