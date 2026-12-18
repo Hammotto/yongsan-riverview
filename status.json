@@ -1,14 +1,14 @@
 {
-  "label": "2026.12.17 17:04 기준",
-  "updated_at": "2026-12-17T17:04:00+09:00",
+  "label": "2026.12.18 11:03 기준",
+  "updated_at": "2026-12-18T11:03:00+09:00",
   "summary": {
     "tot_priv": 635,
     "no_doc_count": 73,
     "eff_priv": 562,
-    "tot_cont": 474,
-    "tot_avail": 161,
-    "contract_rate": 74.6,
-    "eff_contract_rate": 84.3,
+    "tot_cont": 475,
+    "tot_avail": 160,
+    "contract_rate": 74.8,
+    "eff_contract_rate": 84.5,
     "res1_tot": 333,
     "res1_cont": 153,
     "res1_rate": 45.9,
@@ -17,20 +17,20 @@
     "res1_gn_tot": 267,
     "res1_gn_cont": 119,
     "res2_tot": 179,
-    "res2_cont": 18,
-    "res2_rate": 10.1,
-    "res2_sp_cont": 5,
+    "res2_cont": 19,
+    "res2_rate": 10.6,
+    "res2_sp_cont": 6,
     "res2_gn_cont": 13,
-    "tot_sp_av": 26,
+    "tot_sp_av": 25,
     "tot_gn_av": 135,
-    "tot_sp_cont": 102,
+    "tot_sp_cont": 103,
     "tot_gn_cont": 372,
     "sh_reg": 13,
     "youth_av": 44,
-    "newly_av": 117,
+    "newly_av": 116,
     "youth_sp": 7,
     "youth_gn": 37,
-    "newly_sp": 19,
+    "newly_sp": 18,
     "newly_gn": 98,
     "types": {
       "25": {
@@ -63,15 +63,15 @@
       },
       "56": {
         "tot": 342,
-        "avail": 75,
-        "sp_av": 13,
+        "avail": 74,
+        "sp_av": 12,
         "gn_av": 62,
-        "cont_av": 267,
+        "cont_av": 268,
         "res1_tot": 174,
-        "res1_cont": 99,
-        "res1_rate": 56.9,
+        "res1_cont": 100,
+        "res1_rate": 57.5,
         "res1_sp_tot": 33,
-        "res1_sp_cont": 20,
+        "res1_sp_cont": 21,
         "res1_gn_tot": 141,
         "res1_gn_cont": 79
       },
@@ -114,31 +114,35 @@
       },
       "104": {
         "priv": 157,
-        "avail": 37,
-        "sp_av": 10,
+        "avail": 36,
+        "sp_av": 9,
         "gn_av": 27,
-        "cont": 120
+        "cont": 121
       }
     }
   },
-  "rate": 74.6,
+  "rate": 74.8,
   "effective_total": 562,
-  "effective_rate": 84.3,
+  "effective_rate": 84.5,
   "reserve_1st": {
     "total": 333,
     "contracted": 153,
     "rate": 45.9
   },
   "yesterday": {
-    "contracted": 467,
-    "diff_count": 7,
-    "diff_pp": 1.1
+    "contracted": 474,
+    "diff_count": 1,
+    "diff_pp": 0.2
   },
   "changes": {
-    "since": "2026.12.17 16:04 기준",
-    "new_count": 0,
+    "since": "2026.12.17 17:04 기준",
+    "new_count": 1,
     "removed_count": 0,
-    "new_units": {},
+    "new_units": {
+      "104": [
+        504
+      ]
+    },
     "removed_units": {}
   },
   "units": {
@@ -531,6 +535,7 @@
       404,
       405,
       502,
+      504,
       505,
       506,
       507,
