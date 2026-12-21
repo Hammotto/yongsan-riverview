@@ -21,6 +21,13 @@
     "res2_rate": 30.7,
     "res2_sp_cont": 16,
     "res2_gn_cont": 39,
+    "res3_tot": 122,
+    "res3_cont": 1,
+    "res3_rate": 0.8,
+    "res3_sp_tot": 14,
+    "res3_sp_cont": 0,
+    "res3_gn_tot": 108,
+    "res3_gn_cont": 1,
     "tot_sp_av": 15,
     "tot_gn_av": 109,
     "tot_sp_cont": 113,
@@ -45,7 +52,14 @@
         "res1_sp_tot": 3,
         "res1_sp_cont": 2,
         "res1_gn_tot": 17,
-        "res1_gn_cont": 5
+        "res1_gn_cont": 5,
+        "res3_tot": 11,
+        "res3_cont": 0,
+        "res3_rate": 0.0,
+        "res3_sp_tot": 0,
+        "res3_sp_cont": 0,
+        "res3_gn_tot": 11,
+        "res3_gn_cont": 0
       },
       "35": {
         "tot": 73,
@@ -59,7 +73,14 @@
         "res1_sp_tot": 13,
         "res1_sp_cont": 10,
         "res1_gn_tot": 34,
-        "res1_gn_cont": 11
+        "res1_gn_cont": 11,
+        "res3_tot": 26,
+        "res3_cont": 0,
+        "res3_rate": 0.0,
+        "res3_sp_tot": 3,
+        "res3_sp_cont": 0,
+        "res3_gn_tot": 23,
+        "res3_gn_cont": 0
       },
       "56": {
         "tot": 342,
@@ -73,7 +94,14 @@
         "res1_sp_tot": 33,
         "res1_sp_cont": 27,
         "res1_gn_tot": 141,
-        "res1_gn_cont": 92
+        "res1_gn_cont": 92,
+        "res3_tot": 54,
+        "res3_cont": 0,
+        "res3_rate": 0.0,
+        "res3_sp_tot": 6,
+        "res3_sp_cont": 0,
+        "res3_gn_tot": 48,
+        "res3_gn_cont": 0
       },
       "61": {
         "tot": 190,
@@ -87,7 +115,14 @@
         "res1_sp_tot": 17,
         "res1_sp_cont": 12,
         "res1_gn_tot": 75,
-        "res1_gn_cont": 51
+        "res1_gn_cont": 51,
+        "res3_tot": 31,
+        "res3_cont": 1,
+        "res3_rate": 3.2,
+        "res3_sp_tot": 5,
+        "res3_sp_cont": 0,
+        "res3_gn_tot": 26,
+        "res3_gn_cont": 1
       }
     },
     "dongs": {
@@ -128,6 +163,15 @@
     "total": 333,
     "contracted": 153,
     "rate": 45.9
+  },
+  "reserve_3rd": {
+    "total": 122,
+    "contracted": 1,
+    "rate": 0.8,
+    "sp_total": 14,
+    "sp_contracted": 0,
+    "gn_total": 108,
+    "gn_contracted": 1
   },
   "yesterday": {
     "contracted": null,
